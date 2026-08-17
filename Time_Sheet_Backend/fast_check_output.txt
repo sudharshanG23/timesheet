@@ -1,0 +1,18 @@
+Starting script...
+Tables: ['organizations', 'countries', 'departments', 'users', 'workspaces', 'user_page_access', 'chat_history', 'roles', 'department_categories', 'clients', 'project_types', 'holidays', 'task_statuses', 'settings', 'teams', 'expense_categories', 'cost_centers', 'notifications', 'notification_preferences', 'notification_rules', 'support_requests', 'workspace_members', 'saved_views', 'capacities', 'timesheets', 'automation_rules', 'task_templates', 'project_templates', 'saved_filters', 'user_invites', 'scheduled_reports', 'mfa_settings', 'approval_rules', 'integrations', 'webhooks', 'calendar_events', 'file_storage', 'dropdown_configs', 'email_preferences', 'email_logs', 'projects', 'team_members', 'view_shares', 'automation_logs', 'webhook_logs', 'milestones', 'sprints', 'project_phases', 'project_users', 'expenses', 'custom_field_definitions', 'epics', 'project_milestones', 'tasks', 'expense_items', 'expense_approvals', 'expense_audit_logs', 'timesheet_entries', 'task_assignees', 'task_comments', 'task_attachments', 'task_audit_logs', 'task_dependencies', 'active_timers', 'time_logs', 'task_status_logs', 'task_time_logs', 'time_entries', 'custom_field_values', 'task_reminders', 'comment_reactions', 'leave_types', 'sqlite_sequence', 'leave_requests', 'leave_balances', 'project_invites', 'help_categories', 'task_assignment_logs', 'invoices', 'revoked_tokens', 'activity_logs', 'help_articles', 'invoice_lines', 'help_article_attachments', 'leave_request_edit_histories', 'timesheet_approvals', 'permissions', 'role_permissions', 'user_role_assignments', 'timesheet_row_approvals', 'role_page_access', 'department_managers', 'project_settings']
+
+Active Roles:
+(3, 'employee', 'Employee', 0)
+(2, 'project-manager', 'Project Manager', 0)
+(1, 'system-admin', 'System Admin', 0)
+
+Latest Users:
+(8, 'Employee Demo', 'employee@lightidea.test', 3, 0)
+(7, 'Project Manager Demo', 'project.manager@lightidea.test', 2, 0)
+(6, 'System Admin Demo', 'system.admin@lightidea.test', 1, 0)
+(5, 'Leo Martin', 'leo.martin@lightidea.com', 3, 0)
+(4, 'Priya Shah', 'priya.shah@lightidea.com', 3, 0)
+(3, 'Ethan Brooks', 'ethan.brooks@lightidea.com', 2, 0)
+(2, 'Maya Rao', 'maya.rao@lightidea.com', 2, 0)
+(1, 'Organization Admin', 'admin@lightidea.com', 1, 0)
+Done!

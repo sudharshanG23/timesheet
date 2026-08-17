@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+timesheet.db
+test.db
+deploy_backend.sh
+docker-compose.yml
+Dockerfile
+seed.py
+docker-compose.yml.bak_*
+docker-compose.yml.bak_healthcheck_*
+deploy_backend_main_v2.sh

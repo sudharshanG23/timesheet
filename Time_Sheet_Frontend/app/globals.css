@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* Keep Tailwind's dark: utilities in sync with next-themes. Without this,
+   Tailwind v4 follows the operating-system preference while our semantic
+   colors follow the .dark class, which can produce dark cards with light-mode
+   text (most visibly on Activity Logs). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --gray-foreground: #171717;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #ededed;
+  --gray-foreground: #a1a1aa;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-gray-foreground: var(--gray-foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  transition:
+    background-color 300ms ease,
+    color 300ms ease;
+}
+
+/* Hide scrollbar but keep scroll functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* ───── Dropdown / Select visibility fix ───── */
+/* Ensures native <select> options are visible in all themes */
+select {
+  color: var(--foreground);
+  background-color: var(--background);
+}
+
+select option {
+  color: #171717;
+  background-color: #ffffff;
+}
+
+.dark select option {
+  color: #ededed;
+  background-color: #1a1a1a;
+}
+
+/* Ensure all custom dropdowns & comboboxes have full opacity text */
+[role="listbox"] [role="option"],
+[role="combobox"] {
+  color: var(--foreground) !important;
+}
+
+/* Fix for Radix/Headless UI popovers on dark backgrounds */
+[data-radix-select-content],
+[data-radix-dropdown-menu-content] {
+  color: var(--foreground);
+  background-color: var(--background);
+}
+
